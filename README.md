@@ -18,7 +18,7 @@ Sorts a list of names alphabetically in place using Python's built-in `.sort()` 
  Finding the Largest Number
 Uses the built-in `max()` function to find and display the largest value in a list of integers.
 
-### 3. ➕ List Summation
+### 3.  List Summation
 Iterates through a list of numbers using a `for` loop, accumulates the total, and prints the sum.
 
 ### 4.  Removing Duplicates
